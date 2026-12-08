@@ -1,0 +1,83 @@
+{
+ "http://www.饭太硬.net/tv": {
+  "sort_order": 1,
+  "user_ok": true
+ },
+ "https://8815.kstore.vip/tvbox/wmz": {
+  "sort_order": 2,
+  "user_ok": true
+ },
+ "https://9280.kstore.vip/aiwex.json": {
+  "sort_order": 3,
+  "user_ok": true
+ },
+ "http://fish.y456y.com": {
+  "sort_order": 4
+ },
+ "http://肥猫.net": {
+  "sort_order": 5
+ },
+ "https://9877.kstore.space/sun.json": {
+  "sort_order": 6
+ },
+ "http://xhztv.top/4k.json": {
+  "sort_order": 7
+ },
+ "http://xhztv.top/xhz": {
+  "sort_order": 8
+ },
+ "https://movie.66608880.xyz/tvbox/config.json": {
+  "sort_order": 9
+ },
+ "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json": {
+  "sort_order": 10
+ },
+ "https://raw.liucn.cc/box/m.json": {
+  "sort_order": 11
+ },
+ "https://www.252035.xyz/p/jsm.json": {
+  "sort_order": 12
+ },
+ "https://tv.菜妮丝.top": {
+  "sort_order": 13
+ },
+ "https://ys.cxkjg.cn/api/provide/tvbox": {
+  "sort_order": 14
+ },
+ "http://124.71.19.220/c/1": {
+  "sort_order": 15
+ },
+ "https://6800.kstore.vip/fish.json": {
+  "sort_order": 16
+ },
+ "http://home.jundie.top:81/top98.json": {
+  "sort_order": 17
+ },
+ "http://xmbjm.fh4u.org/dc.txt": {
+  "sort_order": 18
+ },
+ "https://ztha.top/TVBox/thdjk.json": {
+  "sort_order": 19
+ },
+ "http://dxawi.github.io/0/0.json": {
+  "sort_order": 20
+ },
+ "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json": {
+  "sort_order": 21
+ },
+ "http://lg.cmvip.cn/output/api.json": {
+  "sort_order": 22
+ },
+ "https://ysc.apei583.dpdns.org/wangpan.json": {
+  "sort_order": 23
+ },
+ "https://ghfast.top/https://raw.githubusercontent.com/laozheng520/jk/main/%E5%AE%9C%E4%BC%98%E7%B2%BE%E9%80%89.json": {
+  "sort_order": 24
+ },
+ "https://g.33445500.xyz/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json": {
+  "sort_order": 25
+ },
+ "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json": {
+  "sort_order": 26
+ }
+}

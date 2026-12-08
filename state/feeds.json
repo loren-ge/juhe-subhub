@@ -1,0 +1,12 @@
+[
+ {
+  "name": "多仓",
+  "url": "https://20780.kstore.space/tvbox/duo.json",
+  "enabled": true
+ },
+ {
+  "name": "追剧么配置列表",
+  "url": "https://b.zhuiju.me/p/3",
+  "enabled": false
+ }
+]
