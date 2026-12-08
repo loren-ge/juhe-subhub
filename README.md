@@ -1,7 +1,3 @@
-# juhe-subhub
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1V62BT4K7)
-
 TVBox / FongMi / 影视仓 订阅的**自动检测 + 自动拼装**。每天跑一轮，产出一页可读的体检面板和三个可直接用的订阅地址。
 
 零第三方依赖（Python 3.10+ 标准库），不需要 pip install，不需要数据库。
@@ -12,16 +8,11 @@ TVBox / FongMi / 影视仓 订阅的**自动检测 + 自动拼装**。每天跑�
 
 | 产物 | 地址 | 给谁用 |
 |---|---|---|
-| **多仓聚合** | `https://ofind.cn/juhe-subhub/merged.json` | 影视仓 / 支持多仓的 TVBox。`{"urls":[...]}`，含自动发现的源 |
-| **多仓精选** | `https://ofind.cn/juhe-subhub/merged-manual.json` | 同上，但**只含人工种子**，不受自动发现影响 |
-| **单仓配置** | `https://ofind.cn/juhe-subhub/tvbox.json` | FongMi / 原生 TVBox。合并成一份完整配置，主源 jar 已选定 |
+| **多仓聚合** | `https://loren-ge.github.io/juhe-subhub/merged.json` | 影视仓 / 支持多仓的 TVBox。`{"urls":[...]}`，含自动发现的源 |
+| **多仓精选** | `https://loren-ge.github.io/juhe-subhub/merged-manual.json` | 同上，但**只含人工种子**，不受自动发现影响 |
+| **单仓配置** | `https://loren-ge.github.io/juhe-subhub/tvbox.json` | FongMi / 原生 TVBox。合并成一份完整配置，主源 jar 已选定 |
 
-面板：`https://ofind.cn/juhe-subhub/`
-
-> 这个账号的 Pages 配了自定义域名 `ofind.cn`，所以 `zhuzhuyule.github.io/juhe-subhub/...`
-> 会 **301 到 `http://ofind.cn/...`**（跳转后会掉到 http）。TVBox 会跟重定向，能用，
-> 但请直接用 `https://ofind.cn` 开头的地址，少一跳、也不降级到明文。
-> 换账号部署时把 `PAGES_BASE` 仓库变量改成自己的地址即可（workflow 会读它）。
+面板：`https://loren-ge.github.io/juhe-subhub/`
 
 **为什么是两个多仓**：`feed` 类源是每轮从父订阅里自动 diff 出来的，作者改一次你的列表就变一次。
 想要稳定集合的人用精选版，想尽量全的人用聚合版。数据都来自同一个 `state/sources.json`。
