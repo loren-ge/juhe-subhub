@@ -1,9 +1,9 @@
 {
- "spider": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg",
+ "spider": "https://xiuxiu-pro-new.meitudata.com/posters/17d9edc960abb9846381a33009c8b0e7.jpg",
  "sites": [
   {
    "key": "点我切源",
-   "name": "片单┃ <修复嘟嘟>",
+   "name": "片单┃ <二修嘟嘟>",
    "type": 3,
    "api": "csp_DouDouGuard",
    "indexs": 1,
@@ -682,6 +682,20 @@
    "changeable": 1,
    "quickSearch": 1,
    "filterable": 1
+  },
+  {
+   "key": "儿童",
+   "name": "📚┃儿童┃启蒙",
+   "type": 3,
+   "api": "http://肥猫.net/api/drpy2.min.js",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "ext": "http://肥猫.net/js/兔小贝.js"
   },
   {
    "key": "世界听书",
@@ -4554,6 +4568,15 @@
    "url": "http://127.0.0.1:5266/iptv.m3u",
    "playerType": 2
   },
+  {
+   "name": "Gather「果」",
+   "type": 3,
+   "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+   "epg": "https://material.1989.click/epg.xml.gz",
+   "ua": "okhttp/3.8.1",
+   "timeout": 10,
+   "playerType": 2
+  },
   {},
   {
    "name": "直播",
@@ -4635,23 +4658,9 @@
    "playerType": 2
   },
   {
-   "name": "🐟斗鱼 ┃ 一起看公网",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
    "name": "🐯虎牙 ┃ 一起看公网",
    "type": 0,
    "url": "https://sub.ottiptv.cc/huyayqk.m3u",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "🎙️YY轮播 ┃ 影视公网",
-   "type": 0,
-   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
    "playerType": 1,
    "ua": "okhttp/3.15"
   },
@@ -4663,16 +4672,32 @@
    "ua": "okhttp/3.15"
   },
   {
-   "name": "📡自动更新 ┃ 全国电视",
+   "name": "🎵音乐台 ┃ 现场MV",
    "type": 0,
-   "url": "https://z.szyyds.cn/iptv",
+   "url": "https://szyyds.cn/tv/live/yy.txt",
    "playerType": 1,
    "ua": "okhttp/3.15"
   },
   {
-   "name": "🎵音乐台 ┃ 现场MV",
+   "name": "🐎小马综合 ┃ 高清直播",
    "type": 0,
-   "url": "https://szyyds.cn/tv/live/yy.txt",
+   "url": "https://szyyds.cn/tv/live/x.txt",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "🐟斗鱼 ┃ 一起看公网",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.15"
+  },
+  {
+   "name": "📡自动更新 ┃ 全国电视",
+   "type": 0,
+   "url": "https://z.szyyds.cn/iptv",
    "playerType": 1,
    "ua": "okhttp/3.15"
   },
@@ -5267,6 +5292,56 @@
    "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
   },
   {
+   "name": "Json聚合",
+   "type": 3,
+   "url": "Demo"
+  },
+  {
+   "name": "Web聚合",
+   "type": 3,
+   "url": "Web"
+  },
+  {
+   "name": "qiyi[官源]",
+   "type": 1,
+   "url": "http://39.104.230.177:1122/lxjx/myyk.php?url="
+  },
+  {
+   "name": "肥猫最可爱",
+   "type": 1,
+   "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/jx.php?id=2&url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "tucheng",
+     "sohu",
+     "搜狐",
+     "letv",
+     "乐视",
+     "mgtv",
+     "芒果",
+     "tnmb",
+     "seven",
+     "yzm",
+     "aliyun",
+     "RJuMao",
+     "bilibili",
+     "1905",
+     "xinvip",
+     "XAL",
+     "qiqi",
+     "XALS",
+     "YuMi-vip"
+    ]
+   }
+  },
+  {
    "name": "云解",
    "type": 0,
    "url": "https://yparse.ik9.cc/index.php?url=",
@@ -5335,16 +5410,6 @@
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
     }
    }
-  },
-  {
-   "name": "Json聚合",
-   "type": 3,
-   "url": "Demo"
-  },
-  {
-   "name": "Web聚合",
-   "type": 3,
-   "url": "Web"
   },
   {
    "name": "json一",
@@ -5823,6 +5888,16 @@
    }
   },
   {
+   "name": "ikun",
+   "type": 0,
+   "url": "https://jx.hls.one/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+    }
+   }
+  },
+  {
    "name": "XY",
    "type": 0,
    "url": "https://jx.xyflv.cc/?url=",
@@ -5836,41 +5911,6 @@
    "name": "公众号：肥猫宝贝",
    "type": 1,
    "url": "http://json.84jia.com/home/api?type=ys&uid=335253&key=demprsyzBMQRVY0234&url=",
-   "ext": {
-    "flag": [
-     "qq",
-     "腾讯",
-     "qiyi",
-     "爱奇艺",
-     "奇艺",
-     "youku",
-     "优酷",
-     "tucheng",
-     "sohu",
-     "搜狐",
-     "letv",
-     "乐视",
-     "mgtv",
-     "芒果",
-     "tnmb",
-     "seven",
-     "yzm",
-     "aliyun",
-     "RJuMao",
-     "bilibili",
-     "1905",
-     "xinvip",
-     "XAL",
-     "qiqi",
-     "XALS",
-     "YuMi-vip"
-    ]
-   }
-  },
-  {
-   "name": "肥猫最可爱",
-   "type": 1,
-   "url": "http://xn--ihqu10cn4c.xn--z7x900a.live/jx.php?id=2&url=",
    "ext": {
     "flag": [
      "qq",
