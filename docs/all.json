@@ -1,0 +1,28 @@
+{
+    "storeHouse": [
+        {
+            "sourceName": "❤️南蔻单仓🍭个人优选🍭",
+            "sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/loren-ge/juhe-subhub/refs/heads/main/docs/dan.json"
+        },
+        {
+            "sourceName": "💙南蔻单仓🍭实时检测🍭",
+            "sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/loren-ge/juhe-subhub/refs/heads/main/docs/tvbox.json"
+        },
+        {
+            "sourceName": "💚南蔻多仓🍭精选检测🍭",
+            "sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/loren-ge/juhe-subhub/refs/heads/main/docs/merged-manual.json"
+        },
+        {
+            "sourceName": "🩵南蔻多仓🍭聚合检测🍭",
+            "sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/loren-ge/juhe-subhub/refs/heads/main/docs/merged.json"
+        },
+        {
+            "sourceName": "💛南蔻多仓🍭个人优选🍭",
+            "sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/loren-ge/juhe-subhub/refs/heads/main/docs/duo.json"
+        },
+        {
+            "sourceName": "💜南蔻🍭26.12.14更新🍭",
+            "sourceUrl": "更新时间"
+        }
+    ]
+}
