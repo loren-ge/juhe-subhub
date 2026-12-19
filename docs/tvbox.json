@@ -1464,16 +1464,6 @@
    "changeable": 1
   },
   {
-   "key": "猫眼资源",
-   "name": "猫眼资源",
-   "type": 1,
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "搜索url": "https://www.maoyanzy.com/index.php/vod/search.html?wd={wd}",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1
-  },
-  {
    "key": "速博资源",
    "name": "速博资源",
    "type": 1,
@@ -1533,6 +1523,20 @@
    "api": "http://jinyingzy.com/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
+   "changeable": 1
+  },
+  {
+   "key": "建安采集",
+   "name": "影视 • 建安",
+   "type": 1,
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "style": {
+    "type": "rect",
+    "ratio": 1.33
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
    "changeable": 1
   },
   {
@@ -2839,21 +2843,6 @@
    "header": {
     "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
    }
-  },
-  {
-   "key": "建安采集",
-   "name": "影视 • 建安",
-   "type": 1,
-   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-   "style": {
-    "type": "rect",
-    "ratio": 1.33
-   },
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "playerType": 2
   },
   {
    "key": "率率",
@@ -5184,6 +5173,14 @@
    "ua": "okhttp/3.15"
   },
   {
+   "name": "📺EasyTV ┃ 熵侦卫视",
+   "type": 0,
+   "url": "https://easyzz.dpdns.org/api/tv.png",
+   "timeout": 10,
+   "changeable": 1,
+   "playerType": 2
+  },
+  {
    "name": "🎙️YY轮播 ┃ 影视公网",
    "type": 0,
    "url": "https://sub.ottiptv.cc/yylunbo.m3u",
@@ -5191,12 +5188,11 @@
    "ua": "okhttp/3.15"
   },
   {
-   "name": "📺EasyTV ┃ 熵侦卫视",
+   "name": "🍚饭太硬 ┃ 精选频道",
    "type": 0,
-   "url": "https://easyzz.dpdns.org/api/tv.png",
-   "timeout": 10,
-   "changeable": 1,
-   "playerType": 2
+   "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.15"
   },
   {
    "name": "🐯虎牙 ┃ 一起看公网",
@@ -5213,18 +5209,13 @@
    "ua": "okhttp/3.15"
   },
   {
-   "name": "🍚饭太硬 ┃ 精选频道",
+   "name": "🐎小马综合 ┃ 高清直播",
    "type": 0,
-   "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
+   "url": "https://szyyds.cn/tv/live/x.txt",
    "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "📡自动更新 ┃ 全国电视",
-   "type": 0,
-   "url": "https://z.szyyds.cn/iptv",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
   },
   {
    "name": "🎵音乐台 ┃ 现场MV",
@@ -5567,18 +5558,18 @@
   {
    "name": "平台直播",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/0?v=1797624001",
+   "url": "http://124.71.19.220/live/1/0?v=1797708006",
    "playerType": 1
   },
   {
    "name": "Guovin",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/1?v=1797624001"
+   "url": "http://124.71.19.220/live/1/1?v=1797708006"
   },
   {
    "name": "港澳台",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/2?v=1797624001",
+   "url": "http://124.71.19.220/live/1/2?v=1797708006",
    "playerType": 1
   },
   {
@@ -5988,15 +5979,6 @@
    "name": "superiptv",
    "type": 0,
    "url": "http://127.0.0.1:5266/iptv.m3u",
-   "playerType": 2
-  },
-  {
-   "name": "Gather「果」",
-   "type": 3,
-   "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-   "epg": "https://material.1989.click/epg.xml.gz",
-   "ua": "okhttp/3.8.1",
-   "timeout": 10,
    "playerType": 2
   }
  ],
@@ -6583,19 +6565,9 @@
    "url": "http://jx.abplayer.top/?url="
   },
   {
-   "name": "M3U8",
+   "name": "okjx",
    "type": 0,
-   "url": "https://jx.m3u8.tv/jiexi/?url=",
-   "ext": {
-    "header": {
-     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
-    }
-   }
-  },
-  {
-   "name": "CK",
-   "type": 0,
-   "url": "https://www.ckplayer.vip/jiexi/?url=",
+   "url": "https://okjx.cc/?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -6613,9 +6585,9 @@
    }
   },
   {
-   "name": "诺讯",
+   "name": "CK",
    "type": 0,
-   "url": "https://www.nxflv.com/?url=",
+   "url": "https://www.ckplayer.vip/jiexi/?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -6623,9 +6595,19 @@
    }
   },
   {
-   "name": "okjx",
+   "name": "M3U8",
    "type": 0,
-   "url": "https://okjx.cc/?url=",
+   "url": "https://jx.m3u8.tv/jiexi/?url=",
+   "ext": {
+    "header": {
+     "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
+    }
+   }
+  },
+  {
+   "name": "诺讯",
+   "type": 0,
+   "url": "https://www.nxflv.com/?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
