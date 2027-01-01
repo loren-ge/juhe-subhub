@@ -969,7 +969,7 @@
    "key": "py_dab2efe9",
    "name": "🍎红果短剧①",
    "type": 3,
-   "api": "https://movie.66608880.xyz/tvbox/py/%E8%87%AA%E5%88%B6%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py?v=local3",
+   "api": "https://movie.66608880.xyz/tvbox/py/%E8%87%AA%E5%88%B6%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
    "searchable": 1,
    "quickSearch": 1,
    "ext": ""
@@ -4956,6 +4956,13 @@
    "playerType": 2
   },
   {
+   "name": "🎙️YY轮播 ┃ 影视公网",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.15"
+  },
+  {
    "name": "🐯虎牙 ┃ 一起看公网",
    "type": 0,
    "url": "https://sub.ottiptv.cc/huyayqk.m3u",
@@ -4970,6 +4977,13 @@
    "ua": "okhttp/3.15"
   },
   {
+   "name": "🍚饭太硬 ┃ 精选频道",
+   "type": 0,
+   "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.15"
+  },
+  {
    "name": "📡自动更新 ┃ 全国电视",
    "type": 0,
    "url": "https://z.szyyds.cn/iptv",
@@ -4980,22 +4994,6 @@
    "name": "🎵音乐台 ┃ 现场MV",
    "type": 0,
    "url": "https://szyyds.cn/tv/live/yy.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15"
-  },
-  {
-   "name": "🐎小马综合 ┃ 高清直播",
-   "type": 0,
-   "url": "https://szyyds.cn/tv/live/x.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "🍚饭太硬 ┃ 精选频道",
-   "type": 0,
-   "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
    "playerType": 1,
    "ua": "okhttp/3.15"
   },
@@ -5069,18 +5067,18 @@
   {
    "name": "平台直播",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/0?v=1798753205",
+   "url": "http://124.71.19.220/live/1/0?v=1798839605",
    "playerType": 1
   },
   {
    "name": "Guovin",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/1?v=1798753205"
+   "url": "http://124.71.19.220/live/1/1?v=1798839605"
   },
   {
    "name": "港澳台",
    "type": 0,
-   "url": "http://124.71.19.220/live/1/2?v=1798753205",
+   "url": "http://124.71.19.220/live/1/2?v=1798839605",
    "playerType": 1
   },
   {
@@ -5948,9 +5946,9 @@
    "url": "http://jx.abplayer.top/?url="
   },
   {
-   "name": "okjx",
+   "name": "诺讯",
    "type": 0,
-   "url": "https://okjx.cc/?url=",
+   "url": "https://www.nxflv.com/?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -5968,9 +5966,9 @@
    }
   },
   {
-   "name": "CK",
+   "name": "okjx",
    "type": 0,
-   "url": "https://www.ckplayer.vip/jiexi/?url=",
+   "url": "https://okjx.cc/?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -5988,9 +5986,9 @@
    }
   },
   {
-   "name": "8090",
+   "name": "CK",
    "type": 0,
-   "url": "https://www.8090g.cn/?url=",
+   "url": "https://www.ckplayer.vip/jiexi/?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
@@ -5998,9 +5996,9 @@
    }
   },
   {
-   "name": "AB",
+   "name": "8090",
    "type": 0,
-   "url": "http://jx.abplayer.top/?url=",
+   "url": "https://www.8090g.cn/?url=",
    "ext": {
     "header": {
      "user-agent": "Mozilla/5.0 (Linux; Android 13; V2049A Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.0.0 Mobile Safari/537.36"
